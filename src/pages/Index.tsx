@@ -1,6 +1,7 @@
 import HeroSection from '@/components/HeroSection';
 import BentoGrid from '@/components/BentoGrid';
 
+
 // Import images
 import heroNorway from '@/assets/hero-norway.jpg';
 import morocco from '@/assets/morocco.jpg';
@@ -71,8 +72,9 @@ const Index = () => {
     <main>
       <HeroSection {...featuredPost} />
       
-      <section className="py-16 md:py-24 border-t border-border">
-        <div className="editorial-container mb-12">
+   {/* Ajout de l'ID stories-section ici */}
+      <section id="stories-section" className="py-16 md:py-24 border-t border-border">
+        <div className="editorial-container mb-0">
           <p className="editorial-caption opacity-0 animate-fade-up">Featured Categories</p>
           <h2 className="editorial-subheading mt-4 opacity-0 animate-fade-up stagger-1">
             Stories from around the world
@@ -81,7 +83,7 @@ const Index = () => {
       </section>
       
       <BentoGrid posts={posts} />
-      
+
       {/* Newsletter Section */}
       <section className="py-24 md:py-32 bg-secondary/30">
         <div className="editorial-container text-center max-w-2xl mx-auto">

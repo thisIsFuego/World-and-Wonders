@@ -201,8 +201,13 @@ const BlogPost = () => {
           <div className="mt-16 pt-12 border-t border-border">
             <p className="editorial-caption mb-4">Continue Exploring</p>
             <Link 
-              to="/" 
+              to="/#stories-section" 
               className="font-serif text-2xl font-light hover:opacity-70 transition-opacity"
+              onClick={() => {
+                setTimeout(() => {
+                  document.getElementById('stories-section')?.scrollIntoView({ behavior: 'smooth' });
+                }, 100);
+              }}
             >
               View All Stories →
             </Link>

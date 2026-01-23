@@ -3,7 +3,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Index from "./pages/Index";
@@ -14,11 +14,35 @@ import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
 
+// --- COMPOSANT DE GESTION DU SCROLL AMÉLIORÉ ---
+const ScrollToTop = () => {
+  const { pathname, hash } = useLocation(); // On récupère aussi le 'hash' (#)
+
+  useEffect(() => {
+    // Cas 1 : Si l'URL contient une ancre (ex: #stories-section)
+    if (hash) {
+      const element = document.getElementById(hash.replace('#', ''));
+      if (element) {
+        // On attend un tout petit peu que la page charge pour scroller
+        setTimeout(() => {
+          element.scrollIntoView({ behavior: 'smooth' });
+        }, 0);
+      }
+    } 
+    // Cas 2 : Navigation standard vers une nouvelle page sans ancre
+    else {
+      window.scrollTo(0, 0);
+    }
+  }, [pathname, hash]); // S'exécute si le chemin OU l'ancre change
+
+  return null;
+};
+// ---------------------------------------
+
 const App = () => {
   const [isDark, setIsDark] = useState(false);
 
   useEffect(() => {
-    // Check for saved preference or system preference
     const savedTheme = localStorage.getItem('theme');
     const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
     
@@ -45,13 +69,14 @@ const App = () => {
         <Toaster />
         <Sonner />
         <BrowserRouter>
+          <ScrollToTop /> 
+          
           <Header isDark={isDark} toggleTheme={toggleTheme} />
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/gallery" element={<Gallery />} />
             <Route path="/about" element={<About />} />
             <Route path="/blog/:slug" element={<BlogPost />} />
-            {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>
           <Footer />

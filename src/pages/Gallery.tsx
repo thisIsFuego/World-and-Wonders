@@ -20,7 +20,7 @@ const galleryImages = [
   { src: morocco, alt: 'Traditional doorway', category: 'Architecture', caption: 'Details of the medina' },
 ];
 
-const categories = ['All', 'Landscape', 'Architecture', 'Street', 'Nature'];
+const categories = ['All', 'Landscape', 'Architecture', 'Street', 'Nature', 'Mode','Sports'];
 
 const Gallery = () => {
   const [activeCategory, setActiveCategory] = useState('All');
