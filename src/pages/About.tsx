@@ -71,7 +71,7 @@ const About = () => {
         </div>
       </div>
 
-      {/* 1. SECTION COUNTRIES (Adventures) - PLACÉE AVANT LE GEAR */}
+      {/* 1. SECTION COUNTRIES (Adventures) */}
       <section className="py-24 bg-secondary/30 w-full px-6 md:px-12 lg:px-20">
         <div className="w-full">
           <div className="text-center mb-16">
@@ -95,7 +95,7 @@ const About = () => {
         </div>
       </section>
 
-      {/* 2. SECTION GEAR (Backpack) - PLACÉE APRÈS LES COUNTRIES */}
+      {/* 2. SECTION GEAR (Backpack) */}
       <section className="py-24 border-t border-border bg-secondary/10 w-full px-6 md:px-12 lg:px-20">
         <div className="w-full">
           <div className="text-center mb-16">
@@ -109,12 +109,12 @@ const About = () => {
             <GearCard 
               icon={<Camera className="w-6 h-6 text-primary" />} 
               title="Camera" 
-              items={["Sony A7 IV", "24-70mm f/2.8 GM", "70-200mm f/2.8 GM", "DJI Mavic 3 Pro"]} 
+              items={["Sony A6700", "18-135mm f/3.5-5.6 OSS", "", "GoPro Hero 14"]} 
             />
             <GearCard 
               icon={<Laptop className="w-6 h-6 text-primary" />} 
               title="Tech" 
-              items={["MacBook Pro 14\"", "iPad Pro + Apple Pencil", "Portable SSD 2TB", "Power Bank 26800mAh"]} 
+              items={["MacBook Pro 13","", "iPad Pro + Apple Pencil", "Portable SSD 2TB", "Power Bank 26800mAh"]} 
             />
             <GearCard 
               icon={<Backpack className="w-6 h-6 text-primary" />} 
@@ -149,17 +149,24 @@ const GearCard = ({ icon, title, items }: { icon: any, title: string, items: str
 
 const countries = [
   { country: 'Norway', flag: '🇳🇴'},
-  { country: 'Japan', flag: '🇯🇵'},
-  { country: 'Morocco', flag: '🇲🇦'},
-  { country: 'Iceland', flag: '🇮🇸'},
-  { country: 'Greece', flag: '🇬🇷'},
+  { country: 'EAU', flag: '​🇦🇪​'},
+  { country: 'Qatar', flag: '🇶🇦​'},
+  { country: 'Monaco', flag: '​🇲🇨​'},
+  { country: 'Senegal', flag: '🇸🇳​'},
   { country: 'France', flag: '🇫🇷'},
   { country: 'Italy', flag: '🇮🇹'},
   { country: 'Portugal', flag: '🇵🇹'},
   { country: 'Spain', flag: '🇪🇸'},
-  { country: 'Thailand', flag: '🇹🇭'},
-  { country: 'Indonesia', flag: '🇮🇩'},
-  { country: 'New Zealand', flag: '🇳🇿' },
+  { country: 'Malta', flag: '​🇲🇹​'},
+  { country: 'Switzerland', flag: '​🇨🇭​​'},
+  { country: 'Bosnia & Herzegonia', flag: '​🇧🇦​​'},
+  { country: 'Latvia', flag: '​🇱🇻​'},
+  { country: 'Austria', flag: '​​🇦🇹​'},
+  { country: 'Netherland', flag: '​🇳🇱​​'},
+  { country: 'Sweden', flag: '​🇸🇪​​'},
+  { country: 'Canaries Island', flag: '​🇮🇨​​'},
+  { country: 'Belgium', flag: '🇧🇪​' },
 ];
+
 
 export default About;

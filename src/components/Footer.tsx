@@ -19,45 +19,53 @@ const Footer = () => {
           </div>
 
           {/* Navigation */}
-          <div className="space-y-4">
-            <h4 className="editorial-caption">Navigate</h4>
-            <div className="flex flex-col gap-3">
-              <Link to="/" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
+          <div className="space-y-6"> {/* Plus d'espace sous le titre pour l'aérer */}
+            <h4 className="editorial-caption text-xs uppercase tracking-[0.3em] font-bold text-foreground">
+              Navigate
+            </h4>
+            <div className="flex flex-col gap-10"> {/* Liens plus espacés et plus grands */}
+              <Link to="/" className="text-muted-foreground hover:text-foreground transition-colors text-sl">
                 Stories
               </Link>
-              <Link to="/gallery" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
+              <Link to="/gallery" className="text-muted-foreground hover:text-foreground transition-colors text-sl">
                 Gallery
               </Link>
-              <Link to="/about" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
+              <Link to="/about" className="text-muted-foreground hover:text-foreground transition-colors text-sl">
                 About
               </Link>
             </div>
           </div>
 
           {/* Social */}
-          <div className="space-y-4">
-            <h4 className="editorial-caption">Connect</h4>
-            <div className="flex gap-4">
+          <div className="space-y-10">
+            <h4 className="editorial-caption text-xs uppercase tracking-[0.3em] font-bold text-foreground">
+              Connect
+            </h4>
+            <div className="flex gap-10"> {/* Icônes plus grandes et plus éloignées */}
+             <a
+              href="https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fdirect%2Ft%2F117040113021683%2F%3F__coig_login%3D1#"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-3 rounded-xl border border-border bg-secondary/20 hover:bg-primary hover:text-white transition-all duration-300 shadow-sm inline-flex items-center justify-center"
+              aria-label="Instagram"
+            >
+              <Instagram size={22} strokeWidth={1.5} />
+            </a>
               <a
-                href="#"
-                className="p-2 rounded-full border border-border hover:bg-secondary transition-colors duration-300"
-                aria-label="Instagram"
-              >
-                <Instagram size={18} />
-              </a>
-              <a
-                href="#"
-                className="p-2 rounded-full border border-border hover:bg-secondary transition-colors duration-300"
+                href="https://x.com/i/flow/login?redirect_after_login=%2Fhome"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-3 rounded-xl border border-border bg-secondary/20 hover:bg-primary hover:text-white transition-all duration-300 shadow-sm"
                 aria-label="Twitter"
               >
-                <Twitter size={18} />
+                <Twitter size={22} strokeWidth={1.5} />
               </a>
-              <a
-                href="#"
-                className="p-2 rounded-full border border-border hover:bg-secondary transition-colors duration-300"
+            <a
+                href="mailto:kevintatienou@gmail.com"
+                className="p-3 rounded-xl border border-border bg-secondary/20 hover:bg-primary hover:text-white transition-all duration-300 shadow-sm inline-flex items-center justify-center"
                 aria-label="Email"
               >
-                <Mail size={18} />
+                <Mail size={22} strokeWidth={1.5} />
               </a>
             </div>
           </div>
@@ -68,7 +76,7 @@ const Footer = () => {
             © {currentYear} World and Wonders. All rights reserved.
           </p>
           <p className="text-sm text-muted-foreground">
-            Made with intention and wanderlust
+            Made with passion and dedication
           </p>
         </div>
       </div>
