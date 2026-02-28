@@ -165,6 +165,7 @@ const countries = [
   { country: 'Netherland', flag: '​🇳🇱​​'},
   { country: 'Sweden', flag: '​🇸🇪​​'},
   { country: 'Canaries Island', flag: '​🇮🇨​​'},
+  { country: 'Ivory Coast', flag: '​🇨🇮​'},
   { country: 'Belgium', flag: '🇧🇪​' },
 ];
 
